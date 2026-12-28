@@ -1,0 +1,731 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="One beautifully simple place to spend, save, grow, and understand your money—with confidence built into every move.">
+  <title>Fintech — Money moves. You move smarter.</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <!-- Floating Glass Header -->
+  <header class="site-header" id="site-header">
+    <nav class="nav-pill" aria-label="Primary">
+      <a href="#top" class="brand" aria-label="Fintech home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 2L2 7l10 5 10-5-10-5z"/>
+            <path d="M2 17l10 5 10-5"/>
+            <path d="M2 12l10 5 10-5"/>
+          </svg>
+        </span>
+        <span class="brand-name">Fintech</span>
+      </a>
+
+      <ul class="nav-links" id="nav-links">
+        <li class="nav-dropdown-wrapper">
+          <button
+            type="button"
+            class="nav-link nav-dropdown-trigger"
+            aria-expanded="false"
+            aria-haspopup="true"
+            aria-controls="product-menu"
+            id="product-menu-btn"
+          >
+            <span>Product</span>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="m6 9 6 6 6-6"/>
+            </svg>
+          </button>
+          <div class="nav-dropdown" id="product-menu" role="menu" hidden>
+            <a href="#solutions" role="menuitem" class="dropdown-item">
+              <span class="dropdown-item-icon" aria-hidden="true">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 7V4a1 1 0 0 0-1-1H5a2 2 0 0 0 0 4h15a1 1 0 0 1 1 1v4h-3a2 2 0 0 0 0 4h3a1 1 0 0 0 1-1v-2a1 1 0 0 0-1-1"/><path d="M3 5v14a2 2 0 0 0 2 2h15a1 1 0 0 0 1-1v-4"/></svg>
+              </span>
+              <span>
+                <strong>Smart Account</strong>
+                <small>Balances, cards &amp; rewards</small>
+              </span>
+            </a>
+            <a href="#features" role="menuitem" class="dropdown-item">
+              <span class="dropdown-item-icon" aria-hidden="true">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="18" x2="18" y1="20" y2="10"/><line x1="12" x2="12" y1="20" y2="4"/><line x1="6" x2="6" y1="20" y2="14"/></svg>
+              </span>
+              <span>
+                <strong>Spending Insights</strong>
+                <small>Clear trends &amp; categories</small>
+              </span>
+            </a>
+            <a href="#features" role="menuitem" class="dropdown-item">
+              <span class="dropdown-item-icon" aria-hidden="true">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+              </span>
+              <span>
+                <strong>Security</strong>
+                <small>Bank-grade protection</small>
+              </span>
+            </a>
+            <a href="#features" role="menuitem" class="dropdown-item">
+              <span class="dropdown-item-icon" aria-hidden="true">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M2 12h20"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+              </span>
+              <span>
+                <strong>Global Money</strong>
+                <small>Multi-currency spending</small>
+              </span>
+            </a>
+          </div>
+        </li>
+        <li><a href="#solutions" class="nav-link">Solutions</a></li>
+        <li><a href="#how-it-works" class="nav-link">How it works</a></li>
+        <li><a href="#customers" class="nav-link">Customers</a></li>
+        <li><a href="#company" class="nav-link">Company</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <button type="button" class="btn btn-ghost" data-open-modal="login-dialog">Log in</button>
+        <button type="button" class="btn btn-primary btn-nav" data-open-modal="signup-dialog">
+          <span>Open an account</span>
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M5 12h14"/><path d="m12 5 7 7-7 7"/>
+          </svg>
+        </button>
+      </div>
+
+      <button
+        type="button"
+        class="mobile-toggle"
+        aria-label="Toggle navigation"
+        aria-expanded="false"
+        aria-controls="mobile-menu"
+        id="mobile-toggle"
+      >
+        <svg class="icon-menu" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <line x1="4" x2="20" y1="6" y2="6"/><line x1="4" x2="20" y1="12" y2="12"/><line x1="4" x2="20" y1="18" y2="18"/>
+        </svg>
+        <svg class="icon-close" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M18 6 6 18"/><path d="m6 6 12 12"/>
+        </svg>
+      </button>
+    </nav>
+
+    <!-- Mobile Navigation Drawer -->
+    <div class="mobile-menu" id="mobile-menu" hidden>
+      <a href="#solutions" class="mobile-link">Solutions</a>
+      <a href="#features" class="mobile-link">Product features</a>
+      <a href="#how-it-works" class="mobile-link">How it works</a>
+      <a href="#customers" class="mobile-link">Customers</a>
+      <a href="#company" class="mobile-link">Company</a>
+      <div class="mobile-menu-actions">
+        <button type="button" class="btn btn-secondary btn-full" data-open-modal="login-dialog">Log in</button>
+        <button type="button" class="btn btn-primary btn-full" data-open-modal="signup-dialog">
+          <span>Open an account</span>
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M5 12h14"/><path d="m12 5 7 7-7 7"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- Hero Section -->
+    <section class="hero" id="top">
+      <div class="hero-glow hero-glow-left" aria-hidden="true"></div>
+      <div class="hero-glow hero-glow-right" aria-hidden="true"></div>
+
+      <div class="container hero-inner">
+        <div class="eyebrow-pill">
+          <span class="eyebrow-dot" aria-hidden="true"></span>
+          <span>Your money, beautifully clear</span>
+        </div>
+
+        <h1 class="hero-title">
+          <span class="hero-title-dark">Money moves.</span>
+          <span class="hero-title-accent">You move smarter.</span>
+        </h1>
+
+        <p class="hero-subtitle">
+          One beautifully simple place to spend, save, grow, and understand your money—with confidence built into every move.
+        </p>
+
+        <div class="hero-ctas">
+          <button type="button" class="btn btn-primary btn-lg" data-open-modal="signup-dialog">
+            <span>Start for free</span>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M5 12h14"/><path d="m12 5 7 7-7 7"/>
+            </svg>
+          </button>
+          <a href="#features" class="btn btn-secondary btn-lg">Explore the product</a>
+        </div>
+
+        <div class="hero-reassurance">
+          <span class="reassurance-item">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>
+            No setup fees
+          </span>
+          <span class="reassurance-item">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>
+            Cancel anytime
+          </span>
+        </div>
+
+        <!-- 3D Dashboard Showcase -->
+        <div class="dashboard-showcase">
+          <div class="dashboard-frame">
+            <img
+              src="assets/dashboard.png"
+              alt="Fintech financial dashboard showing balances, rewards, spending, earnings, and transactions"
+              class="dashboard-img"
+              width="1076"
+              height="807"
+              fetchpriority="high"
+            >
+            <div class="dashboard-sheen" aria-hidden="true"></div>
+          </div>
+
+          <div class="floating-badge floating-badge-left" aria-label="$2,480 saved this month">
+            <span class="floating-badge-icon badge-icon-light" aria-hidden="true">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="18" x2="18" y1="20" y2="10"/><line x1="12" x2="12" y1="20" y2="4"/><line x1="6" x2="6" y1="20" y2="14"/></svg>
+            </span>
+            <span class="floating-badge-text">
+              <strong>$2,480 saved</strong>
+              <span>This month</span>
+            </span>
+          </div>
+
+          <div class="floating-badge floating-badge-right" aria-label="Payment received just now">
+            <span class="floating-badge-icon badge-icon-dark" aria-hidden="true">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>
+            </span>
+            <span class="floating-badge-text">
+              <strong>Payment received</strong>
+              <span>Just now</span>
+            </span>
+          </div>
+        </div>
+
+        <!-- Trusted By Logo Marquee -->
+        <p class="trusted-label">Trusted by forward-thinking teams and people</p>
+        <div class="logo-marquee" aria-label="Trusted companies">
+          <div class="logo-track">
+            <div class="logo-group">
+              <span class="logo-item">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg>
+                Vertex
+              </span>
+              <span class="logo-item">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="m12 2 2.4 7.6L22 12l-7.6 2.4L12 22l-2.4-7.6L2 12l7.6-2.4z"/></svg>
+                Northstar
+              </span>
+              <span class="logo-item">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M2 12h20"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+                Linear Lab
+              </span>
+              <span class="logo-item">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg>
+                Form
+              </span>
+              <span class="logo-item">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="m12 2 2.4 7.6L22 12l-7.6 2.4L12 22l-2.4-7.6L2 12l7.6-2.4z"/></svg>
+                Altitude
+              </span>
+              <span class="logo-item">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M2 12h20"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+                Monogram
+              </span>
+            </div>
+            <div class="logo-group" aria-hidden="true">
+              <span class="logo-item">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg>
+                Vertex
+              </span>
+              <span class="logo-item">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="m12 2 2.4 7.6L22 12l-7.6 2.4L12 22l-2.4-7.6L2 12l7.6-2.4z"/></svg>
+                Northstar
+              </span>
+              <span class="logo-item">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="10"/><path d="M2 12h20"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+                Linear Lab
+              </span>
+              <span class="logo-item">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg>
+                Form
+              </span>
+              <span class="logo-item">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="m12 2 2.4 7.6L22 12l-7.6 2.4L12 22l-2.4-7.6L2 12l7.6-2.4z"/></svg>
+                Altitude
+              </span>
+              <span class="logo-item">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="10"/><path d="M2 12h20"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+                Monogram
+              </span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Dark Value Proposition Section -->
+    <section class="section-dark" id="solutions">
+      <div class="container">
+        <div class="split-header">
+          <div class="split-header-left">
+            <div class="eyebrow-pill eyebrow-pill-dark">
+              <span class="eyebrow-dot" aria-hidden="true"></span>
+              <span>Built for real life</span>
+            </div>
+            <h2 class="section-title section-title-light">
+              Everything money needs. Nothing it doesn’t.
+            </h2>
+          </div>
+          <p class="split-header-desc split-header-desc-dark">
+            Fintech connects every part of your financial life, giving you clarity today and confidence for what comes next.
+          </p>
+        </div>
+
+        <div class="pillars-grid">
+          <article class="pillar-card">
+            <div class="pillar-top">
+              <span class="icon-box icon-box-sky" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 7V4a1 1 0 0 0-1-1H5a2 2 0 0 0 0 4h15a1 1 0 0 1 1 1v4h-3a2 2 0 0 0 0 4h3a1 1 0 0 0 1-1v-2a1 1 0 0 0-1-1"/><path d="M3 5v14a2 2 0 0 0 2 2h15a1 1 0 0 0 1-1v-4"/></svg>
+              </span>
+              <span class="mono-index">01</span>
+            </div>
+            <div class="pillar-body">
+              <h3 class="pillar-title">One smart account</h3>
+              <p class="pillar-desc">See your balance, spending, cards, and rewards in one calm, easy-to-read workspace.</p>
+            </div>
+            <a href="#features" class="pillar-link">
+              <span>Explore feature</span>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+            </a>
+          </article>
+
+          <article class="pillar-card">
+            <div class="pillar-top">
+              <span class="icon-box icon-box-sky" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="18" x2="18" y1="20" y2="10"/><line x1="12" x2="12" y1="20" y2="4"/><line x1="6" x2="6" y1="20" y2="14"/></svg>
+              </span>
+              <span class="mono-index">02</span>
+            </div>
+            <div class="pillar-body">
+              <h3 class="pillar-title">Money that makes sense</h3>
+              <p class="pillar-desc">Turn everyday transactions into useful insights and smarter financial decisions.</p>
+            </div>
+            <a href="#features" class="pillar-link">
+              <span>Explore feature</span>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+            </a>
+          </article>
+
+          <article class="pillar-card">
+            <div class="pillar-top">
+              <span class="icon-box icon-box-sky" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+              </span>
+              <span class="mono-index">03</span>
+            </div>
+            <div class="pillar-body">
+              <h3 class="pillar-title">Security at every step</h3>
+              <p class="pillar-desc">Bank-grade protection, instant alerts, and controls that always keep you in charge.</p>
+            </div>
+            <a href="#features" class="pillar-link">
+              <span>Explore feature</span>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+            </a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Bento Product Features Section -->
+    <section class="section-features" id="features">
+      <div class="container">
+        <div class="center-header">
+          <div class="eyebrow-pill">
+            <span class="eyebrow-dot" aria-hidden="true"></span>
+            <span>Product features</span>
+          </div>
+          <h2 class="section-title center-title">
+            A clearer view changes everything.
+          </h2>
+          <p class="center-subtitle">
+            Small, thoughtful tools that work together to make a big difference to your financial life.
+          </p>
+        </div>
+
+        <div class="bento-grid">
+          <!-- Feature 01 -->
+          <article class="bento-card bento-blue bento-span-7">
+            <div class="bento-content">
+              <span class="icon-box icon-box-frost" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="18" x2="18" y1="20" y2="10"/><line x1="12" x2="12" y1="20" y2="4"/><line x1="6" x2="6" y1="20" y2="14"/></svg>
+              </span>
+              <p class="bento-eyebrow">Feature 01</p>
+              <h3 class="bento-title">Know where your money goes.</h3>
+              <p class="bento-desc">Automatic categories and simple trends turn your spending into a story you can actually use.</p>
+            </div>
+
+            <div class="spending-widget" aria-label="Monthly spending chart for April">
+              <div class="spending-widget-header">
+                <strong>Monthly spending</strong>
+                <span>April</span>
+              </div>
+              <div class="spending-bars" role="img" aria-label="Bar chart showing daily spending trend across April with peak spending near April 24">
+                <span class="bar" style="--h: 36%" title="Apr 03: $142"></span>
+                <span class="bar" style="--h: 52%" title="Apr 06: $208"></span>
+                <span class="bar" style="--h: 40%" title="Apr 09: $160"></span>
+                <span class="bar" style="--h: 65%" title="Apr 12: $260"></span>
+                <span class="bar" style="--h: 47%" title="Apr 15: $188"></span>
+                <span class="bar" style="--h: 76%" title="Apr 18: $304"></span>
+                <span class="bar" style="--h: 60%" title="Apr 21: $240"></span>
+                <span class="bar bar-active" style="--h: 82%" title="Apr 24: $328 (peak)"></span>
+                <span class="bar" style="--h: 55%" title="Apr 27: $220"></span>
+                <span class="bar" style="--h: 70%" title="Apr 30: $280"></span>
+              </div>
+              <div class="spending-widget-footer">
+                <span>Apr 01</span>
+                <span>Apr 30</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Feature 02: Interactive Transfer Card -->
+          <article class="bento-card bento-sand bento-span-5">
+            <div class="bento-content">
+              <span class="icon-box icon-box-frost" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>
+              </span>
+              <p class="bento-eyebrow">Feature 02</p>
+              <h3 class="bento-title">Move money in a moment.</h3>
+              <p class="bento-desc">Fast, transparent transfers with the right details at the right time.</p>
+            </div>
+
+            <form class="transfer-widget" id="transfer-form" novalidate>
+              <label class="transfer-label" id="send-to-label">Send to</label>
+              <div class="recipient-row" role="radiogroup" aria-labelledby="send-to-label">
+                <button type="button" class="avatar-btn is-selected" role="radio" aria-checked="true" data-recipient="Jordan Miller">JM</button>
+                <button type="button" class="avatar-btn" role="radio" aria-checked="false" data-recipient="Samira Khan">SK</button>
+                <button type="button" class="avatar-btn" role="radio" aria-checked="false" data-recipient="Theo Navarro">TN</button>
+                <button type="button" class="avatar-btn avatar-add" aria-label="Add new recipient" data-recipient="New Recipient">+</button>
+              </div>
+              <div class="amount-box">
+                <span class="currency-prefix" aria-hidden="true">$</span>
+                <input
+                  type="text"
+                  inputmode="decimal"
+                  class="amount-input"
+                  id="transfer-amount"
+                  value="1,250"
+                  aria-label="Transfer amount in dollars"
+                >
+                <span class="amount-cents" aria-hidden="true">.00</span>
+              </div>
+              <button type="submit" class="btn-transfer" id="transfer-submit">Send money</button>
+              <p class="transfer-status" id="transfer-status" role="status" aria-live="polite"></p>
+            </form>
+          </article>
+
+          <!-- Feature 03 -->
+          <article class="bento-card bento-white bento-span-5 bento-split">
+            <div class="bento-content">
+              <span class="icon-box icon-box-navy" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+              </span>
+              <p class="bento-eyebrow">Feature 03</p>
+              <h3 class="bento-title">Protection that never clocks out.</h3>
+            </div>
+
+            <ul class="security-list">
+              <li class="security-item">
+                <span class="security-check" aria-hidden="true">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>
+                </span>
+                <span>Biometric sign-in</span>
+              </li>
+              <li class="security-item">
+                <span class="security-check" aria-hidden="true">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>
+                </span>
+                <span>Instant card controls</span>
+              </li>
+              <li class="security-item">
+                <span class="security-check" aria-hidden="true">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>
+                </span>
+                <span>Real-time fraud alerts</span>
+              </li>
+            </ul>
+          </article>
+
+          <!-- Feature 04 -->
+          <article class="bento-card bento-sky bento-span-7">
+            <div class="bento-content">
+              <span class="icon-box icon-box-frost" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M2 12h20"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+              </span>
+              <p class="bento-eyebrow">Global money</p>
+              <h3 class="bento-title">Spend here, there, anywhere.</h3>
+              <p class="bento-desc">Use one account across currencies, without the usual hidden surprises.</p>
+            </div>
+
+            <div class="currency-orbit" aria-hidden="true">
+              <span class="currency-coin coin-usd">$</span>
+              <span class="currency-coin coin-eur">€</span>
+              <span class="currency-coin coin-gbp">£</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- How It Works Section -->
+    <section class="section-steps" id="how-it-works">
+      <div class="container">
+        <div class="steps-panel">
+          <div class="split-header">
+            <div class="split-header-left">
+              <div class="eyebrow-pill">
+                <span class="eyebrow-dot" aria-hidden="true"></span>
+                <span>How it works</span>
+              </div>
+              <h2 class="section-title">From zero to clear in three steps.</h2>
+            </div>
+            <p class="split-header-desc">
+              No paperwork mountains. No confusing setup. Just a smarter financial life, ready when you are.
+            </p>
+          </div>
+
+          <div class="steps-grid">
+            <article class="step-card">
+              <div class="step-top">
+                <span class="step-badge">01</span>
+                <svg class="step-arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+              </div>
+              <h3 class="step-title">Create your account</h3>
+              <p class="step-desc">Get started in minutes with a quick, secure sign-up.</p>
+            </article>
+
+            <article class="step-card">
+              <div class="step-top">
+                <span class="step-badge">02</span>
+                <svg class="step-arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+              </div>
+              <h3 class="step-title">Connect your money</h3>
+              <p class="step-desc">Bring your accounts and cards together in one place.</p>
+            </article>
+
+            <article class="step-card">
+              <div class="step-top">
+                <span class="step-badge">03</span>
+              </div>
+              <h3 class="step-title">Grow with confidence</h3>
+              <p class="step-desc">Use clear insights to spend, save, and plan better.</p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Customer Stories Carousel -->
+    <section class="section-testimonials" id="customers">
+      <div class="container">
+        <div class="eyebrow-pill">
+          <span class="eyebrow-dot" aria-hidden="true"></span>
+          <span>Customer stories</span>
+        </div>
+
+        <div class="testimonials-header">
+          <h2 class="section-title testimonials-title">People feel better about money with Fintech.</h2>
+          <div class="carousel-controls">
+            <button type="button" class="carousel-btn" id="prev-review" aria-label="Previous review">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5"/><path d="m12 19-7-7 7-7"/></svg>
+            </button>
+            <button type="button" class="carousel-btn" id="next-review" aria-label="Next review">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+            </button>
+          </div>
+        </div>
+
+        <div class="carousel-stage" role="region" aria-roledescription="carousel" aria-label="Customer testimonials">
+          <article class="review-card review-side review-prev" id="review-prev" aria-hidden="true">
+            <blockquote class="review-side-quote" id="prev-quote"></blockquote>
+          </article>
+
+          <article class="review-card review-active" id="review-active" aria-live="polite" aria-atomic="true">
+            <div class="review-stars" aria-label="5 out of 5 stars">★★★★★</div>
+            <blockquote class="review-quote" id="active-quote">
+              “The weekly insights changed how I plan my cash flow. It feels like having a finance team in my pocket.”
+            </blockquote>
+            <div class="review-author">
+              <span class="review-avatar" id="active-initials" aria-hidden="true">ML</span>
+              <div>
+                <p class="review-name" id="active-name">Marcus Lin</p>
+                <p class="review-role" id="active-role">Small business owner</p>
+              </div>
+            </div>
+          </article>
+
+          <article class="review-card review-side review-next" id="review-next" aria-hidden="true">
+            <blockquote class="review-side-quote" id="next-quote"></blockquote>
+          </article>
+
+          <div class="carousel-fade carousel-fade-left" aria-hidden="true"></div>
+          <div class="carousel-fade carousel-fade-right" aria-hidden="true"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Bottom CTA Banner -->
+    <section class="section-cta">
+      <div class="container">
+        <div class="cta-banner">
+          <span class="cta-arc cta-arc-tl" aria-hidden="true"></span>
+          <span class="cta-arc cta-arc-br" aria-hidden="true"></span>
+          <div class="cta-content">
+            <p class="cta-eyebrow">Your next money move</p>
+            <h2 class="cta-title">Make it a smart one.</h2>
+            <p class="cta-subtitle">
+              Join Fintech today and turn your money into a clear plan for what comes next.
+            </p>
+            <button type="button" class="btn btn-primary btn-lg" data-open-modal="signup-dialog">
+              <span>Open your free account</span>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M5 12h14"/><path d="m12 5 7 7-7 7"/>
+              </svg>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer" id="company">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <a href="#top" class="brand brand-footer" aria-label="Fintech home">
+            <span class="brand-mark brand-mark-footer" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 2L2 7l10 5 10-5-10-5z"/>
+                <path d="M2 17l10 5 10-5"/>
+                <path d="M2 12l10 5 10-5"/>
+              </svg>
+            </span>
+            <span class="brand-name brand-name-light">Fintech</span>
+          </a>
+          <p class="footer-tagline">
+            A clearer, kinder way to move through your financial life.
+          </p>
+        </div>
+
+        <div class="footer-columns">
+          <div class="footer-col">
+            <h3>Product</h3>
+            <ul>
+              <li><a href="#top">Overview</a></li>
+              <li><a href="#solutions">Accounts</a></li>
+              <li><a href="#features">Cards</a></li>
+              <li><a href="#features">Insights</a></li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <h3>Company</h3>
+            <ul>
+              <li><a href="#company">About</a></li>
+              <li><a href="#company">Careers</a></li>
+              <li><a href="#company">Press</a></li>
+              <li><a href="#company">Contact</a></li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <h3>Resources</h3>
+            <ul>
+              <li><a href="#how-it-works">Help center</a></li>
+              <li><a href="#features">Security</a></li>
+              <li><a href="#customers">Community</a></li>
+              <li><a href="#company">Status</a></li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <h3>Legal</h3>
+            <ul>
+              <li><a href="#company">Privacy</a></li>
+              <li><a href="#company">Terms</a></li>
+              <li><a href="#company">Licenses</a></li>
+              <li><a href="#company">Cookies</a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>© 2026 Fintech Finance, Inc. All rights reserved.</p>
+        <p>Designed for a clearer financial future.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Log In Dialog -->
+  <dialog class="auth-dialog" id="login-dialog" aria-labelledby="login-title">
+    <div class="dialog-header">
+      <div>
+        <h2 id="login-title">Welcome back</h2>
+        <p>Sign in to your Fintech workspace.</p>
+      </div>
+      <button type="button" class="dialog-close" data-close-modal aria-label="Close dialog">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg>
+      </button>
+    </div>
+    <form class="dialog-form" id="login-form">
+      <label class="field">
+        <span>Email</span>
+        <input type="email" name="email" placeholder="you@company.com" autocomplete="email" required>
+      </label>
+      <label class="field">
+        <span>Password</span>
+        <input type="password" name="password" placeholder="••••••••" autocomplete="current-password" required>
+      </label>
+      <button type="submit" class="btn btn-primary btn-full btn-lg">Log in</button>
+      <p class="form-feedback" role="status" aria-live="polite"></p>
+    </form>
+  </dialog>
+
+  <!-- Open Account Dialog -->
+  <dialog class="auth-dialog" id="signup-dialog" aria-labelledby="signup-title">
+    <div class="dialog-header">
+      <div>
+        <h2 id="signup-title">Open your free account</h2>
+        <p>Get started in minutes. No setup fees, cancel anytime.</p>
+      </div>
+      <button type="button" class="dialog-close" data-close-modal aria-label="Close dialog">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg>
+      </button>
+    </div>
+    <form class="dialog-form" id="signup-form">
+      <label class="field">
+        <span>Full name</span>
+        <input type="text" name="name" placeholder="Alex Morgan" autocomplete="name" required>
+      </label>
+      <label class="field">
+        <span>Email</span>
+        <input type="email" name="email" placeholder="you@company.com" autocomplete="email" required>
+      </label>
+      <button type="submit" class="btn btn-primary btn-full btn-lg">
+        <span>Create free account</span>
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+      </button>
+      <p class="form-feedback" role="status" aria-live="polite"></p>
+    </form>
+  </dialog>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
